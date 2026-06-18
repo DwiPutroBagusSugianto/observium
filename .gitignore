@@ -1,0 +1,7 @@
+config.php
+.config.php.swp
+rrd/
+logs/
+*.log
+mibs/
+update/
